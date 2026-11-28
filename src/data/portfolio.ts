@@ -16,7 +16,7 @@ export const metrics: Stat[] = [
     sublabel: "EXPERIENCE",
   },
   {
-    value: "7+",
+    value: "6+",
     label: "PROJECTS",
     sublabel: "SHIPPED",
   },
@@ -29,8 +29,47 @@ export const metrics: Stat[] = [
 
 export const projects: Project[] = [
   {
-    id: "kangsusu",
+    id: "retail-sales-performance",
     number: "01",
+    title: "Retail Sales Performance",
+    subtitle: "Business Intelligence & Profitability Dashboard",
+    year: "2026",
+    category: "Business Intelligence Dashboard",
+    description:
+      "Interactive Google Looker Studio dashboard analyzing 6,130+ multi-outlet retail transactions to evaluate revenue trends, product demand, and outlet profitability.",
+    technologies: ["Google Looker Studio", "Google Sheets", "Data Analytics", "Business Intelligence"],
+    featured: true,
+    image: "/projects/retail-sales-dashboard.png",
+    liveUrl: "https://datastudio.google.com/reporting/c4d7a385-bdb4-498a-b6d7-e8e5b4d50354",
+    caseStudy: {
+      context:
+        "A business intelligence project focused on transforming retail transaction data into actionable insights to monitor sales performance, product demand, and outlet profitability across multiple locations.",
+      problem:
+        "Retail businesses need a structured way to monitor revenue performance, identify top-selling products, compare outlet contributions, and understand sales patterns to support operational and business decisions.",
+      approach:
+        "Prepared and analyzed retail transaction data using Google Sheets, then developed an interactive Google Looker Studio dashboard to visualize key performance indicators, sales trends, product performance, and outlet profitability.",
+      contribution: [
+        "Prepared and organized 6,130 simulated retail transaction records across five outlets for analysis.",
+        "Conducted exploratory data analysis (EDA) to identify revenue patterns, product performance, and outlet-level profitability.",
+        "Developed interactive data visualizations and KPI scorecards to monitor business performance.",
+        "Translated analytical findings into business recommendations for inventory planning and outlet performance evaluation.",
+      ],
+      implementation:
+        "Structured retail transaction dataset in Google Sheets and connected it to Google Looker Studio. Implemented calculated metrics, interactive date and category filters, KPI scorecards, time-series analysis, product rankings, and outlet profitability comparisons.",
+      result: [
+        "Analyzed 6,130 simulated transactions across five retail outlets.",
+        "Identified Yogyakarta as the highest revenue-contributing outlet, accounting for 24.73% of total revenue.",
+        "Identified Oreo Cheese as the top-selling product, with 1,103 units sold.",
+        "Discovered Saturday as the day with the highest average daily revenue, approximately Rp2.20 million.",
+        "Generated data-driven recommendations for inventory planning and outlet performance monitoring.",
+      ],
+      reflection:
+        "This project uses simulated retail transaction data for portfolio and analytical practice. It reinforced my ability to integrate data modeling in spreadsheets with dynamic Looker Studio dashboards, translating granular transaction logs into clear, executive-level business intelligence.",
+    },
+  },
+  {
+    id: "kangsusu",
+    number: "02",
     title: "KangSusu Dashboard",
     subtitle: "Sales & Business Performance Dashboard",
     year: "2026",
@@ -75,7 +114,7 @@ export const projects: Project[] = [
   },
   {
     id: "esensi",
-    number: "02",
+    number: "03",
     title: "Esensi",
     subtitle: "Internal Event Management System",
     year: "2025",
@@ -112,7 +151,7 @@ export const projects: Project[] = [
   },
   {
     id: "skin-checker-ai",
-    number: "03",
+    number: "04",
     title: "Skin Checker AI",
     subtitle: "AI-Powered Facial Skin Classifier",
     year: "2025",
@@ -143,9 +182,10 @@ export const projects: Project[] = [
       ],
     },
   },
+  /*
   {
     id: "saliwang-catering",
-    number: "04",
+    number: "05",
     title: "SaliwangCatering",
     subtitle: "Commercial UMKM Catering Platform",
     year: "2024",
@@ -176,6 +216,7 @@ export const projects: Project[] = [
       ],
     },
   },
+  */
   {
     id: "wana-jonggol-park",
     number: "05",
@@ -239,9 +280,10 @@ export const projects: Project[] = [
       ],
     },
   },
+  /*
   {
     id: "smart-parking",
-    number: "07",
+    number: "08",
     title: "Smart Parking System",
     subtitle: "IoT Real-Time Telemetry Monitor",
     year: "2024",
@@ -273,6 +315,7 @@ export const projects: Project[] = [
       ],
     },
   },
+  */
 ];
 
 export const additionalProjects: AdditionalProject[] = [];
@@ -280,7 +323,7 @@ export const additionalProjects: AdditionalProject[] = [];
 export const experiences: Experience[] = [
   {
     id: "cipta-rasa-farm",
-    role: "Business Development",
+    role: "Business Development & Analyst",
     company: "Cipta Rasa Farm",
     location: "Bogor, Indonesia",
     duration: "Mar 2026 – Present",
@@ -391,12 +434,26 @@ export const skillCategories: SkillCategory[] = [
   },
   {
     category: "TOOLS",
-    skills: ["Git", "Jira", "Postman", "VS Code", "Google Colab", "Microsoft Word", "Microsoft Excel", "Microsoft PowerPoint"],
+    skills: [
+      "Google Looker Studio",
+      "Google Sheets",
+      "Git",
+      "Jira",
+      "Postman",
+      "VS Code",
+      "Google Colab",
+      "Microsoft Word",
+      "Microsoft Excel",
+      "Microsoft PowerPoint",
+    ],
   },
   {
     category: "TECHNICAL SKILLS",
     skills: [
+      "Business Intelligence (BI)",
       "Data Analytics & Visualization",
+      "Sales & Revenue Analytics",
+      "KPI Reporting & Dashboarding",
       "Data Cleaning & Preprocessing",
       "Exploratory Data Analysis (EDA)",
       "Product Analysis",

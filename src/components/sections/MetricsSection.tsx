@@ -15,6 +15,9 @@ import {
   Database,
   Search,
   LineChart,
+  TrendingUp,
+  Target,
+  PieChart,
 } from "lucide-react";
 
 // Varied Organic Flower Divider Icons (4 distinct flower shapes)
@@ -277,12 +280,37 @@ function SkillLogo({ name, className = "h-5 w-5" }: { name: string; className?: 
           <path fill="#FFF" d="M7.5 7.2h5.2c2.4 0 4.1 1.5 4.1 3.8s-1.7 3.8-4.1 3.8H9.8V19H7.5V7.2zm2.3 5.7h2.8c1.2 0 2-.7 2-1.9s-.8-1.9-2-1.9H9.8v3.8z" />
         </svg>
       );
+    case "Google Looker Studio":
+    case "Looker Studio":
+      return (
+        <svg viewBox="0 0 24 24" className={className}>
+          <rect width="24" height="24" rx="4" fill="#1A73E8" />
+          <path fill="#FFF" d="M6 6v12h3V6H6zm4.5 4v8h3v-8h-3zm4.5 3v5h3v-5h-3z" />
+        </svg>
+      );
+    case "Google Sheets":
+      return (
+        <svg viewBox="0 0 24 24" className={className}>
+          <path fill="#0F9D58" d="M14 2H6c-1.1 0-2 .9-2 2v16c0 1.1.9 2 2 2h12c1.1 0 2-.9 2-2V8l-6-6z" />
+          <path fill="#87CEAB" d="M14 2v6h6" />
+          <path fill="#FFF" d="M7.5 12h9v1.5h-9zm0 3h9v1.5h-9zm0 3h9v1.5h-9z" />
+          <path fill="#FFF" d="M11 11v8h1.5v-8z" />
+        </svg>
+      );
     case "KaggleNotebook":
       return (
         <svg viewBox="0 0 24 24" className={className}>
           <path fill="#20BEFF" d="M18.825 23.859h-5.443l-6.241-8.905-2.032 1.959v6.946H.508V.141h4.601v12.222l7.77-12.222h5.534l-7.79 11.233 8.202 12.485z"/>
         </svg>
       );
+    case "Business Intelligence":
+    case "Business Intelligence (BI)":
+      return <TrendingUp className={`${className} text-emerald-400`} />;
+    case "Sales & Revenue Analytics":
+      return <BarChart3 className={`${className} text-indigo-400`} />;
+    case "KPI Reporting":
+    case "KPI Reporting & Dashboarding":
+      return <Target className={`${className} text-amber-400`} />;
     case "Data Analytics & Visualization":
       return <BarChart3 className={`${className} text-[#8B7CFF]`} />;
     case "Data Cleaning & Preprocessing":
@@ -389,8 +417,10 @@ const DOMAINS: SkillDomain[] = [
     title: "Tools",
     shortLabel: "Tools",
     description:
-      "Utilizing modern developer workflows, project management tools, API debugging, and productivity platforms.",
+      "Utilizing modern developer workflows, business intelligence platforms, API debugging, and productivity suites.",
     skills: [
+      { name: "Google Looker Studio" },
+      { name: "Google Sheets" },
       { name: "Git" },
       { name: "Jira" },
       { name: "Postman" },
@@ -406,9 +436,12 @@ const DOMAINS: SkillDomain[] = [
     title: "Technical Skills",
     shortLabel: "Technical Skills",
     description:
-      "Core professional capabilities in data analytics, product analysis, user research, and cross-functional execution.",
+      "Core professional capabilities in business intelligence, revenue analytics, product analysis, and strategic execution.",
     skills: [
+      { name: "Business Intelligence" },
       { name: "Data Analytics & Visualization" },
+      { name: "Sales & Revenue Analytics" },
+      { name: "KPI Reporting" },
       { name: "Data Cleaning & Preprocessing" },
       { name: "Exploratory Data Analysis" },
       { name: "Product Analysis" },

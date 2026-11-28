@@ -123,10 +123,8 @@ function InteractiveProjectBackground() {
 
 const FILTERS = [
   { id: "all", label: "ALL" },
-  { id: "data", label: "DATA & BI" },
-  { id: "web", label: "WEB" },
-  { id: "ai", label: "AI" },
-  { id: "other", label: "OTHER" },
+  { id: "data-ai", label: "DATA & AI" },
+  { id: "web", label: "WEB & DESIGN" },
 ];
 
 export function ProjectsSection() {
@@ -161,22 +159,16 @@ export function ProjectsSection() {
     if (activeFilter === "all") return true;
 
     const cat = p.category.toLowerCase();
-    const isWeb =
-      cat.includes("web") ||
-      cat.includes("enterprise") ||
-      cat.includes("commercial") ||
-      cat.includes("tourism");
-    const isAi = cat.includes("machine learning") || cat.includes("ai");
-    const isData =
+    const isDataAi =
       cat.includes("data") ||
       cat.includes("business intelligence") ||
       cat.includes("analytics") ||
-      cat.includes("dashboard");
+      cat.includes("dashboard") ||
+      cat.includes("machine learning") ||
+      cat.includes("ai");
 
-    if (activeFilter === "web") return isWeb;
-    if (activeFilter === "data") return isData;
-    if (activeFilter === "ai") return isAi;
-    if (activeFilter === "other") return !isWeb && !isAi && !isData;
+    if (activeFilter === "data-ai") return isDataAi;
+    if (activeFilter === "web") return !isDataAi;
 
     return true;
   });
